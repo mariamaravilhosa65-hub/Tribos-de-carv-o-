@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Tribos de Carvão</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="c" width="960" height="540"></canvas>
+
+  <div id="hud">
+    <div class="hb gold"><i class="coin"></i><b id="gold">0</b></div>
+    <div class="hb">Pop <b id="pop">0/12</b></div>
+    <div class="hb lv" id="lv"></div>
+    <button id="bmute" title="Som">&#9834;</button>
+    <button id="pause">II</button>
+  </div>
+
+  <div id="moveC"><button id="bl">&#9664;</button><button id="br">&#9654;</button></div>
+  <button id="batk">ATACAR</button>
+  <button id="bfree">Soltar</button>
+  <div id="banner"></div>
+
+  <div id="upgrades" hidden></div>
+
+  <div id="bar">
+    <div id="qwrap"><div id="qbar"></div></div>
+    <div id="train"></div>
+    <div id="cmds">
+      <button class="sb" data-s="0">Recuar</button>
+      <button class="sb" data-s="1">Defender</button>
+      <button class="sb" data-s="2">Atacar</button>
+    </div>
+    <div id="side">
+      <button id="bctrl">Controlar</button>
+      <button id="bupg">Melhorias</button>
+    </div>
+  </div>
+
+  <div id="modal" hidden></div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
